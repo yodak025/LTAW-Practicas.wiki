@@ -1,11 +1,30 @@
-Welcome to the LTAW-Practicas wiki!
+
 
 # ¡Bienvenido!
 Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías Web.
 
-[Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
+## Índice:
+- [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
 
+<link rel="stylesheet" href="styles.css">
+<style>
+.callout {
+  border-left: 5px solid #0077cc;
+  background: #eef6ff;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: sans-serif;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+.callout strong {
+  color: #0055aa;
+  font-size: 1.1em;
+}
+</style>
 
+<div class="callout">
+  <strong>Nota:</strong> Este es un callout bien perrón.
+</div>
 
 
 # Enunciado Práctica 0 (ESPECIFICACIONES)
