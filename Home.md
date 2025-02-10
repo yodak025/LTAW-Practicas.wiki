@@ -3,9 +3,7 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
 
 ## Índice:
 - [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2<!-- filepath: /c:/Users/diego/LTAW/Practicas/LTAW-Practicas.wiki/Home.md -->
-<style>
-@import url("styles.css");
-</style>
+
 
 # ¡Bienvenido!
 Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías Web.
