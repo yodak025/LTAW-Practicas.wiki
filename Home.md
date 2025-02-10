@@ -6,7 +6,7 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
 [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
 
 
-![ERROR](https://github.com/yodak025/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif)
+
 
 # Enunciado Práctica 0 (ESPECIFICACIONES)
 ___
