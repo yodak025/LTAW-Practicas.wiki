@@ -1,30 +1,24 @@
-
-
 # ¡Bienvenido!
 Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías Web.
 
 ## Índice:
-- [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
-
-<link rel="stylesheet" href="styles.css">
+- [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2<!-- filepath: /c:/Users/diego/LTAW/Practicas/LTAW-Practicas.wiki/Home.md -->
 <style>
-.callout {
-  border-left: 5px solid #0077cc;
-  background: #eef6ff;
-  padding: 15px;
-  border-radius: 8px;
-  font-family: sans-serif;
-  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
-}
-.callout strong {
-  color: #0055aa;
-  font-size: 1.1em;
-}
+@import url("styles.css");
 </style>
 
-<div class="callout">
-  <strong>Nota:</strong> Este es un callout bien perrón.
-</div>
+# ¡Bienvenido!
+Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías Web.
+  
+## Índice:
+- [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
+- Práctica 1
+
+<aside style="border-left: 5px solid #0077cc; background: #eef6ff; padding: 15px; border-radius: 8px; font-family: sans-serif; box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);">
+  <strong style="color: #0055aa; font-size: 1.5em;">Nota:</strong> 
+  
+</aside>
+  
 
 
 # Enunciado Práctica 0 (ESPECIFICACIONES)
@@ -52,3 +46,66 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica. Así, las imágenes a utilizar en la página principal de la wiki (que estamos creando en la práctica 0), estarán alojadas en la carpeta P0/wiki. Las de la práctica 1 estarán en P1/wiki, las de la 2 en P2/wiki, etc...
 
 TODAS las imágenes usadas deben estar alojadas en tu repositorio
+
+# Propuesta para la Práctica 0
+
+## Portada
+¡Bienvenido a la wiki de las prácticas de LTAW!
+
+## Índice de contenido
+- [¡Bienvenido!](#bienvenido)
+  - [Índice:](#índice)
+- [¡Bienvenido!](#bienvenido-1)
+  - [Índice:](#índice-1)
+- [Enunciado Práctica 0 (ESPECIFICACIONES)](#enunciado-práctica-0-especificaciones)
+- [Propuesta para la Práctica 0](#propuesta-para-la-práctica-0)
+  - [Portada](#portada)
+  - [Índice de contenido](#índice-de-contenido)
+  - [Breve CV](#breve-cv)
+  - [Descripción técnica del equipo](#descripción-técnica-del-equipo)
+  - [Panel lateral índice](#panel-lateral-índice)
+  - [Enlaces](#enlaces)
+  - [Licencia](#licencia)
+  - [Ejemplo de Tabla](#ejemplo-de-tabla)
+  - [Imagen de ejemplo](#imagen-de-ejemplo)
+
+## Breve CV
+**Nombre:** Diego  
+**Perfil de GitHub:** [Diego](https://github.com/diego)  
+**LinkedIn:** [Diego](https://www.linkedin.com/in/diego)
+
+## Descripción técnica del equipo
+**Hardware:**
+- Procesador: Intel Core i7
+- RAM: 16GB
+- Disco Duro: 512GB SSD
+
+**Sistema Operativo:**
+- Windows 10
+
+**Periféricos:**
+- Teclado mecánico
+- Ratón óptico
+- Monitor 24"
+
+## Panel lateral índice
+- [Práctica 1](P1/wiki)
+- [Práctica 2](P2/wiki)
+- [Práctica 3](P3/wiki)
+
+## Enlaces
+- [Documentación de Markdown](https://www.markdownguide.org)
+- [GitHub](https://github.com)
+
+## Licencia
+Este trabajo está licenciado bajo la licencia CC-By-SA.
+
+## Ejemplo de Tabla
+| Componente | Descripción |
+|------------|-------------|
+| CPU        | Intel Core i7 |
+| RAM        | 16GB         |
+| SSD        | 512GB        |
+
+## Imagen de ejemplo
+![Ejemplo de imagen](P0/wiki/ejemplo.png)
