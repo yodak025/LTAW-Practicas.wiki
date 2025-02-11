@@ -3,7 +3,7 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
 
 # Índice:
 ## Prácticas:
-- [Práctica 0: About Me!](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-1:-About-me!)
+- [Práctica 0: About Me!](https://github.com/yodak025/LTAW-Practicas/wiki/P0_About-me)
 - [Práctica 1: Coming soon!]()
 - [Práctica 2: Coming soon!]()
 - [Práctica 3: Coming soon!]()
