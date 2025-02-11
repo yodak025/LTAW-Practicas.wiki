@@ -1,21 +1,16 @@
 # ¡Bienvenido!
 Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías Web.
 
-## Índice:
-- [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2<!-- filepath: /c:/Users/diego/LTAW/Practicas/LTAW-Practicas.wiki/Home.md -->
+# Índice:
+## Prácticas:
+- [Práctica 0: About Me!]()
+- [Práctica 1: Coming soon!]()
+- [Práctica 2: Coming soon!]()
+- [Práctica 3: Coming soon!]()
+- [Práctica 4: Coming soon!]()
 
-
-# ¡Bienvenido!
-Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías Web.
-  
-## Índice:
+## Recursos Interesantes: 
 - [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
-- Práctica 1
-
-<aside style="border-left: 5px solid #0077cc; background: #eef6ff; padding: 15px; border-radius: 8px; font-family: sans-serif; box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);">
-  <strong style="color: #0055aa; font-size: 1.5em;">Nota:</strong> 
-  
-</aside>
   
 
 
@@ -52,9 +47,9 @@ TODAS las imágenes usadas deben estar alojadas en tu repositorio
 
 ## Índice de contenido
 - [¡Bienvenido!](#bienvenido)
-  - [Índice:](#índice)
-- [¡Bienvenido!](#bienvenido-1)
-  - [Índice:](#índice-1)
+- [Índice:](#índice)
+  - [Prácticas:](#prácticas)
+  - [Recursos Interesantes:](#recursos-interesantes)
 - [Enunciado Práctica 0 (ESPECIFICACIONES)](#enunciado-práctica-0-especificaciones)
 - [Propuesta para la Práctica 0](#propuesta-para-la-práctica-0)
   - [Portada](#portada)
