@@ -4,7 +4,7 @@
 [**Página Principal**](https://github.com/yodak025/LTAW-Practicas/wiki/)
 
 ## Prácticas:
-- [Práctica 0: About Me!](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-1:-About-me!)
+- [Práctica 0: About Me!](https://github.com/yodak025/LTAW-Practicas/wiki/P0_About_me)
 - [Práctica 1: Coming soon!]()
 - [Práctica 2: Coming soon!]()
 - [Práctica 3: Coming soon!]()
