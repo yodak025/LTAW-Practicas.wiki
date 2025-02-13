@@ -42,8 +42,16 @@ ffmpeg -i input.mp3 -c:a libopus -b:a 96k output.opus
 - `-b:a 96k`: Configura la tasa de bits en 96 kbps, buscando realizar .
 
 ### Comparación de Formatos
-![AAC](https://github.com/yodak025/LTAW-Practicas/blob/main/P0/wiki/TresPuertas.aac)
+[AAC](https://github.com/yodak025/LTAW-Practicas/blob/main/P0/wiki/TresPuertas.aac)
 [Opus](https://github.com/yodak025/LTAW-Practicas/blob/main/P0/wiki/TresPuertas.opus)
+<audio controls>
+  <source src="https://github.com/yodak025/LTAW-Practicas/blob/main/P0/wiki/TresPuertas.aac" type="audio/mpeg">
+  Tu navegador no soporta el audio.
+</audio>
+<audio controls>
+  <source src="https://github.com/yodak025/LTAW-Practicas/blob/main/P0/wiki/TresPuertas.opus" type="audio/mpeg">
+  Tu navegador no soporta el audio.
+</audio>
 
 ## Conclusión
 Para garantizar compatibilidad con la mayoría de los navegadores y reproductores web, se recomienda utilizar **AAC en contenedor MP4**. Si el objetivo es máxima compresión con buena calidad y se acepta menor compatibilidad, **Opus** es una alternativa viable.
