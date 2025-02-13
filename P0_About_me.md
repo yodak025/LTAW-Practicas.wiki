@@ -24,7 +24,7 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
   - [Descripción técnica del equipo](#descripción-técnica-del-equipo)
   - [Imagen de ejemplo](#imagen-de-ejemplo)
   - [Enlaces externos](#enlaces-externos)
-  - [Licencia](#licencia)
+  - [Sobre la licencia](#sobre-la-licencia)
 
 ## Breve CV
 **Nombre:** Diego Sota (usuario: Yodak025)  
@@ -62,7 +62,6 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
 3. [El método más aburridamente eficiente para compartir música en nuestro tiempo](https://www.youtube.com/watch?v=70J5rwZMHPk)
 4. [Squoosh](https://squoosh.app/)
 
-## Licencia
-Claramente voy a utilizar CC-By-SA, no es momento de andarse con mierdas de propiedad intelectual.
+## Sobre la licencia
+Claramente voy a utilizar CC-By-SA, no es momento de andarse con mierdas de propiedad intelectual. De hecho, voy a ponerla en un footer. Por favor, haz click en la imagen, es la diferencia entre tener una wiki de noob y tener tremenda wiki super pro, y me preocupa seriamente que nadie se dé cuenta. 
 
-[![CC-By-SA](https://github.com/yodak025/LTAW-Practicas/blob/main/P0/wiki/CC-By-SA.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
