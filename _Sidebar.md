@@ -1,4 +1,4 @@
-![ERROR: Carga de imagen](https://github.com/yodak025/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif)
+![ERROR: Carga de imagen](https://github.com/yodak025/LTAW-Practicas/blob/main/P0/wiki/Ejercicio2-img1.gif)
 # Índice:
 
 [**Página Principal**](https://github.com/yodak025/LTAW-Practicas/wiki/)

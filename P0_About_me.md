@@ -1,11 +1,11 @@
 # ¡Bienvenido a la *Práctica 0: About me!*
 En esta primera práctica, vamos a hablar un poco sobre mí, y sobre la creación de documentación en wikis de Github. 
 
-# ¿Cómo crear una wiki?
+## ¿Cómo crear una wiki?
 
 Esta sección sirve de guía rápida para crear wikis. 
 
-## Requisitos generales
+### Requisitos generales
 - Portada y cabeceras específicas para organizar la información en secciones.
 - Índice de contenido con enlaces a las diferentes secciones.
 - Panel lateral índice para acceder a la documentación de cada práctica.
@@ -17,20 +17,21 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
 
 ## Índice de contenido
 - [¡Bienvenido a la *Práctica 0: About me!*](#bienvenido-a-la-práctica-0-about-me)
-- [¿Cómo crear una wiki?](#cómo-crear-una-wiki)
-  - [Requisitos generales](#requisitos-generales)
+  - [¿Cómo crear una wiki?](#cómo-crear-una-wiki)
+    - [Requisitos generales](#requisitos-generales)
   - [Índice de contenido](#índice-de-contenido)
   - [Breve CV](#breve-cv)
   - [Descripción técnica del equipo](#descripción-técnica-del-equipo)
-  - [Ejemplo de Tabla](#ejemplo-de-tabla)
   - [Imagen de ejemplo](#imagen-de-ejemplo)
 
 ## Breve CV
 **Nombre:** Diego Sota (usuario: Yodak025)  
 **Formación:** Estudiante del Grado en Ingeniería en Sistemas Audiovisuales en la Universidad Rey Juan Carlos.  
-**Intereses:** Aplicaciones audiovisuales, sonido y tecnología web.  
-**Habilidades:** Experiencia en desarrollo web, gráficos 3D, programación en JavaScript y proyectos de red cliente-servidor.  
-**Contacto:** [LinkedIn](https://www.linkedin.com/in/diego-sota-a4a09a286/) · [GitHub](https://github.com/yodak025)
+**Especialización:** Interés en sonido, desarrollo de experiencias audiovisuales y la creación de aplicaciones web.  
+**Habilidades:** Experiencia en desarrollo web (HTML, CSS, JavaScript), gráficos 3D, programación en entornos asíncronos, y proyectos colaborativos de red cliente-servidor.  
+**Atributos personales:** Perseverante, tranquilo y apasionado por el aprendizaje continuo.  
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/diego-sota-a4a09a286/) · [GitHub](https://github.com/yodak025)  
+
 
 ## Descripción técnica del equipo
 **Hardware:**
@@ -48,9 +49,6 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
 
 **Periféricos:**
   Actualmente estoy pasando por una fase minimalista, por lo que uso simplemente un ratón viejo :D
-
-
-## Ejemplo de Tabla
 
 
 ## Imagen de ejemplo
