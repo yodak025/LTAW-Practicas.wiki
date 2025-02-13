@@ -52,4 +52,4 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
 
 
 ## Imagen de ejemplo
-![Ejemplo de imagen](P0/wiki/ejemplo.png)
+[...]()
