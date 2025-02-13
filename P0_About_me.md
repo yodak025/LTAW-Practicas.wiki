@@ -23,6 +23,7 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
   - [Breve CV](#breve-cv)
   - [Descripción técnica del equipo](#descripción-técnica-del-equipo)
   - [Imagen de ejemplo](#imagen-de-ejemplo)
+  - [Enlaces externos](#enlaces-externos)
 
 ## Breve CV
 **Nombre:** Diego Sota (usuario: Yodak025)  
@@ -53,3 +54,9 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
 
 ## Imagen de ejemplo
 [...](https://github.com/yodak025/LTAW-Practicas/wiki/About_Real_Me)
+
+## Enlaces externos
+1. [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
+2. [LinkedIn](https://www.linkedin.com/in/diego-sota-a4a09a286/)
+3. [El método más aburridamente eficiente para compartir música en nuestro tiempo](https://www.youtube.com/watch?v=70J5rwZMHPk)
+4. [Squoosh](https://squoosh.app/)

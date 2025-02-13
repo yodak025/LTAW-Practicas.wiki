@@ -14,9 +14,9 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 
 - [x] Listas de items
 - [x] Encabezados al menos a 2 niveles
-- [ ] Imágenes
+- [x] Imágenes
 - [x] Enlaces
-- [ ] Texto en negrita y en cursiva
+- [x] Texto en negrita y en cursiva
 - [x] Al menos una tabla
 
 Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica. Así, las imágenes a utilizar en la página principal de la wiki (que estamos creando en la práctica 0), estarán alojadas en la carpeta P0/wiki. Las de la práctica 1 estarán en P1/wiki, las de la 2 en P2/wiki, etc...
