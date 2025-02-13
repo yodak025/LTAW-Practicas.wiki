@@ -52,4 +52,4 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
 
 
 ## Imagen de ejemplo
-[...]()
+[...](https://github.com/yodak025/LTAW-Practicas/wiki/About_Real_Me)
