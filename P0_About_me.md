@@ -64,4 +64,5 @@ Para más detalles, consulta la [lista de requerimientos](https://github.com/yod
 
 ## Licencia
 Claramente voy a utilizar CC-By-SA, no es momento de andarse con mierdas de propiedad intelectual.
+
 [![CC-By-SA](https://github.com/yodak025/LTAW-Practicas/blob/main/P0/wiki/CC-By-SA.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
