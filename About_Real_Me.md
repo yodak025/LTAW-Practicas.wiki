@@ -46,10 +46,12 @@ ffmpeg -i input.mp3 -c:a libopus -b:a 96k output.opus
 - `-b:a 96k`: Configura la tasa de bits en 96 kbps, buscando realizar .
 
 ### Evaluación
+El archivo original (MP3) ocupa un total de 9´41MB. Mediante la compresión a AAC, he conseguido reducirlo a 3'83MB, mientras que el archivo comprimido a Opus se ha  reducido a 2'85MB. Esto tiene, en realidad, más que ver con la tasa binaria seleccionada para cada conversión, pero la realidad es que no presentan grandes diferencias en cuanto a calidad. 
+
 Esto es todo muy interesante, pero no he sido capaz de embeber los archivos en esta wiki. Por tanto, me veo obligado a recurrir a [el método más aburridamente eficiente para compartir música en nuestro tiempo](https://www.youtube.com/watch?v=70J5rwZMHPk).
 
 ## Conclusión
 Podría parecer que todo este proceso ha sido una pérdida de tiempo. Para algunos, quizá lo sea. Por desgracia, es innegable que el tiempo es finito,que tenemos obligaciones que atender. Pero no se debe confundir lo importante con lo urgente. No soy el primero en darme cuenta de que vivimos en un mundo que nos exprime hasta dejarnos secos. Y estoy completamente a favor de cuidar nuestro valioso tiempo. Pero, ¿desde cuando la experimentación es perder el tiempo? Experimentar es la única forma de aprender consistente en el largo plazo. Y, dicho sea de paso, es la mejor forma de disfrutar en el proceso, por lo que considero que es la forma correcta. Y sí, admito que no es la forma más rápida. Pero pienso que en un mundo con google maps no tiene ninguna gracia dedicarnos a buscar la ruta más corta. Así soy yo; me lío, me pierdo, me encuentro y aprendo de ello. En tanto que sirve para ilustrar mi punto, esta página supone una buena utilización de mi tiempo. 
 
 ## Despedida 
-¡Casi lo olvido! Para comprimir la portada del álbum he utilizado [Squoosh](https://squoosh.app/). A veces da coraje lo bien que funcionan algunos proyectos open source. Pocas cosas me hacen confiar tanto en la humanidad con esto. ¡Nos vemos en la próxima!
+¡Casi lo olvido! Para comprimir la portada del álbum he utilizado [Squoosh](https://squoosh.app/). A veces, da coraje lo bien que funcionan algunos proyectos open source. Pocas cosas me hacen confiar tanto en la humanidad con esto. ¡Nos vemos en la próxima!
