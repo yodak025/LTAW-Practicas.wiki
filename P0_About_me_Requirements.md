@@ -3,12 +3,12 @@
 Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
 - [x] Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-- [ ] Índice de contenido: Enlaces a las diferentes secciones de la página principal
+- [x] Índice de contenido: Enlaces a las diferentes secciones de la página principal
 - [x] Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 - [x] Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 - [x] Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-- [ ] Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
-- [ ] Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+- [x] Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
+- [x] Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
 
