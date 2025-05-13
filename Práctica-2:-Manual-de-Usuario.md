@@ -39,4 +39,4 @@ Este botón despliega un dropdown con las siguientes opciones:
 - **Log Out**: Al hacer clic, se cierra la sesión del usuario.
 
 ## Más información
-Este servidor genera páginas programadas usando *React* al vuelo mediante una implementación casera de *Server Side Rendering*, genera prompts para *modelos de lenguaje* y los manda encapsulados en peticiones *HTTP* a la *API* de un *LLM*. Para más información sobre el funcionamiento, consultar la [documentación técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-1:-Documentaci%C3%B3n-T%C3%A9cnica).
+Este servidor genera páginas programadas usando *React* al vuelo mediante una implementación casera de *Server Side Rendering*, genera prompts para *modelos de lenguaje* y los manda encapsulados en peticiones *HTTP* a la *API* de un *LLM*. Para más información sobre el funcionamiento, consultar la [documentación técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-2:-Documentaci%C3%B3n-T%C3%A9cnica).
