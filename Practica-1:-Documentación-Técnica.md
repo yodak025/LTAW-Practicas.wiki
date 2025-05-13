@@ -99,4 +99,4 @@ Además, se utilizan hooks para gestionar el estado y los efectos en componentes
 Vite es una herramienta moderna de construcción y servidor de desarrollo que permite iniciar y actualizar aplicaciones de forma muy rápida mediante Hot Module Replacement (HMR). En este proyecto, Vite se utiliza para compilar y agrupar los componentes de React, optimizando tanto el tiempo de arranque como el rendimiento en producción. Su configuración, basada en plugins facilita la integración de React y mejora la experiencia de desarrollo en comparación con herramientas tradicionales.
 
 ### ¿Qué es una SPA?
-Single Page Application, son aplicaciones web que funcionan enteramente con un solo HTML. 
+Single Page Application, son aplicaciones web que funcionan enteramente con un solo HTML que es modificado durante la ejecución mediante código JavaScript. 
