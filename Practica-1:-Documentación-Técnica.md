@@ -50,11 +50,37 @@ React se suele utilizar para crear SPAs, pero esto violaría las especificacione
 Contiene los archivos finales que serán servidos para el cliente. Puede parecer complejo, pero al final este directorio contiene los assets necesarios, los archivos HTML definidos para cada página y una serie de JavaScripts que contienen todo lo necesario para que el cliente pueda ejecutar las funcionalidades de la página. Si se inspecciona su contenido, es un jeroglífico indescifrable. Esto es intencionado, pues aporta una capa extra de seguridad. El css del proyecto se mantiene idéntico, pero se compacta en archivos según el componente. 
 A nivel de Backend, esto no tiene demasiadas implicaciones, ya que el contenido que se sirve es en realidad una web "normal" con JavaScript puro. 
 
+#### ¿Y esto como se controla? 
+Para ejecución no es necesario hacer nada, pues se sirven los archivos generados. No obstante, para realizar modificaciones, es necesario instalar las dependencias del frontend. 
+
+Desde dentro del directorio que aloja el frontend(`cd P1/frontend/` en la terminal), se debe comenzar instalando las dependencias del proyecto con:
+    npm install
+Esto instalará las dependencias definidas dentro del package.json, como en cualquier otro proyecto npm.
+
+Para trabajar más cómodamente, hay un script de desarrollo frontend 
+    npm run dev
+Este llama a vite, que se ocupa de lanzar el cliente de forma estática. Muy útil para probar cambios sin necesidad de buildear los archivos.
+
+Para transpilar los archivos jsx a vanilla JavaScript y empaquetar la aplicación, se utiliza el script:
+
+    npm run build
+De esta forma, Vite se ocupa de generar el frontend. Para poder empaquetar nuevas páginas, se debe modificar el archivo `vite.config.js`, en la sección:
+
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        notFound: './error-404.html',
+        product: './product.html'
+      }
+    }
+Se debe declarar el nombre del script que contiene el punto de entrada de la página (que es el lugar donde se renderiza) como clave y la ruta relativa a dist/ como valor, en formato JSON. Así, Vite sabe qué y donde tiene que generar.
+
+
 ## Tecnologías Implicadas
 - Servidor Web con Node.js vanilla, sin utilizar Express. 
 - Frontend Web utilizando React.js para las páginas servidas de forma estática. 
 - Para la transpilación y el empaquetado se ha utilizado Vite.
-- Ha sido necesario utilizar npm para instalar Vite
+- Ha sido necesario utilizar npm para instalar Vite.
 
 ## Mejoras.
 A continuación, se enuncian las mejoras implementadas sobre las especificaciones de la práctica.
