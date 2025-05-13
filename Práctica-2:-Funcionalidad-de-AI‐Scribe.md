@@ -1,0 +1,1 @@
+# Práctica 2: Funcionalidad de AI-Scribe
