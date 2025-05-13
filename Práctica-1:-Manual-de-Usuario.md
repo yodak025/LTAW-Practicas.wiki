@@ -12,4 +12,4 @@ Para ejecutar el servidor desde la terminal:
     node tienda.js
 
 ## Más información
-Las páginas están generadas con React.js. Para más información sobre el funcionamiento, consultar la [documentación técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-1:-Documentaci%C3%B3n-T%C3%A9cnica)
+Las páginas están generadas con React.js. Para más información sobre el funcionamiento, consultar la [documentación técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-1:-Documentaci%C3%B3n-T%C3%A9cnica).
