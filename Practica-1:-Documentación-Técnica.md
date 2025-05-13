@@ -1,6 +1,6 @@
 # Documentación Técnica
 ## Objetivos
-Esta práctica tiene por objetivo generar un backend que sirva un frontend estático. Supone un primer esqueleto para la realización del proyecto [AI-Scribe]()
+La [práctica 1](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Dise%C3%B1o-y-servido-est%C3%A1tico) tiene por objetivo generar un backend que sirva un frontend estático. Supone un primer esqueleto para la realización del proyecto [AI-Scribe](https://github.com/yodak025/LTAW-Practicas/wiki/AI%E2%80%90Scribe)
 
 ## Estructura e Implementación 
 El proyecto presenta la siguiente estructura:
