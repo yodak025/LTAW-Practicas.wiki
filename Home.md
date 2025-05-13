@@ -9,12 +9,12 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
 
 - [Práctica 0: About Me!](https://github.com/yodak025/LTAW-Practicas/wiki/P0_About_me)
 - [Práctica 1: Tienda Estática](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Dise%C3%B1o-y-servido-est%C3%A1tico)
-    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Dise%C3%B1o-y-servido-est%C3%A1tico)
-    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Dise%C3%B1o-y-servido-est%C3%A1tico)
+    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Manual-de-Usuario)
+    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-1:-Documentaci%C3%B3n-T%C3%A9cnica)
 
 - [Práctica 2: Funcionalidad de AI-Scribe](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-2:-Funcionalidad-de-AI‐Scribe)
-    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Dise%C3%B1o-y-servido-est%C3%A1tico)
-    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Dise%C3%B1o-y-servido-est%C3%A1tico)
+    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Manual-de-Usuario)
+    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-2:-Documentaci%C3%B3n-T%C3%A9cnica)
 - [Práctica 3: Coming soon!]()
 - [Práctica 4: Coming soon!]()
 # 
