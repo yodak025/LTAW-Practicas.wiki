@@ -1,2 +1,2 @@
-# Práctica 1: Diseño y servido estático. 
+# Práctica 1: Tienda Estática. 
 [Tienda Online]()
