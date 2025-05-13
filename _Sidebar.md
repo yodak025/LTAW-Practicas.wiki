@@ -9,7 +9,7 @@
 
 - [Práctica 0: About Me!](https://github.com/yodak025/LTAW-Practicas/wiki/P0_About_me)
 - [Práctica 1: Tienda Estática](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Dise%C3%B1o-y-servido-est%C3%A1tico)
-- [Práctica 2: Coming soon!]()
+- [Práctica 2: Funcionalidad de AI-Scribe](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-2:-Funcionalidad-de-AI‐Scribe)
 - [Práctica 3: Coming soon!]()
 - [Práctica 4: Coming soon!]()
 
