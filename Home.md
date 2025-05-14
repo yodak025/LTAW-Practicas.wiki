@@ -17,10 +17,10 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
     - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-2:-Documentaci%C3%B3n-T%C3%A9cnica)
 - [Práctica 3: Kill Two Birds with One Stone ‐ The Game](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-3:-Kill-Two-Birds-with-One-Stone-‐-The-Game)
     - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Manual-de-Usuario)
-    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-3:-Documentaci%C3%B3n-T%C3%A9cnica)
+    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-3:-Documentación-Técnica)
 - [Práctica 4: Kill Two Birds with One Stone ‐ Server App]()
     - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Manual-de-Usuario) 
-    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-4:-Documentaci%C3%B3n-T%C3%A9cnica)
+    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-4:-Documentaci%C3%B3n-T%C3%A9cnica)
 
 ## Recursos Interesantes: 
 - [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
