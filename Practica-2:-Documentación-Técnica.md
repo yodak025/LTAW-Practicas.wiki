@@ -68,7 +68,7 @@ Ahora, la carpeta de components no se ubica dentro del cliente. Esto es delibera
 4. Pero claro, para poder utilizar el componente `<App />`, será necesario caracterizarlo con las props que hemos utilizado antes. Por esto, en el HTML generado al vuelo, se incluyen las props y se asignan como propiedad de `window`, dentro de una etiqueta `<script>` . Dentro del script de hidratación, se llama a esta propiedad y se obtienen las props. 
 5. Esto es todo muy bonito, pero ningún navegador entiende JSX. Por eso, es necesario transpilar y empaquetar el hidratador. De este proceso resulta el archivo bundle.js, que contiene todo lo necesario para que el navegador haga funcionar nuestras páginas generadas al vuelo con SSR. Por tanto, el HTML solicita este script al servidor.
 
-Debo mencionar que esta parte ha sido muy bella, que he aprendido una barbaridad, pero también que ha sido terriblemente doloroso. En el proceso de pegarme cabezazos contra la pared, di con [este vídeo](https://www.youtube.com/watch?v=f01dheEMMew), que explica el proceso de una forma mucho más simple y agradable a la vista.
+Debo mencionar que esta parte ha sido muy bella, que he aprendido una barbaridad, pero también que ha sido terriblemente doloroso. En este desquiciante proceso, di con [este vídeo](https://www.youtube.com/watch?v=f01dheEMMew), que explica el proceso de una forma mucho más simple y agradable a la vista.
  
 ### `document-generation/`
 Los documentos son generados de la siguiente forma:
