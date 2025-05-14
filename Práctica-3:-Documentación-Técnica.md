@@ -22,6 +22,9 @@ Las funciones de red del juego están implementadas principalmente con *websocke
 #### Inputs 
 Los controles del juego varían según el rol del jugador y el dispositivo. En el caso de la piedra, se hace uso de un drawing pad, un canvas sobre el cual se dibuja una línea recta arrastrando el cursor o el dedo en el caso de dispositivos móviles. Esta línea determina la trayectoria que tomará la piedra en la siguiente iteración del loop. En el caso de los pájaros, serán controlados los dos en simultaneo. En el caso de PCs, los controles serán manejados con las teclas awsd para el Blue Bird y las arrowKeys para el Green Bird. Para activar la función Poop, se utiliza la tecla espacio. En el caso de dispositivos móviles, se utilizarán dos drawing pads y el clic en la pantalla.  
 
+#### Constantes
+Las constantes han sido abstraídas en un archivo propio para poder personalizar el juego de forma más cómoda. Para el desarrollo, se han implementado funcionalidades especiales como colliders visibles. Se pueden activar desde la constante DEBUG.
+
 ### Interfaz
 Se ha implementado un sistema de interfaces dinámico. Se busca crear una SPA con Vanilla JavaScript. Para esto, se emula el sistema de componentes de frameworks como React.js . Se tienen los siguientes componentes:
 - **ArrowBack**: Botón con forma de flecha. Recibe un callback y lo ejecuta al recibir la acción clic.
