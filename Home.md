@@ -4,7 +4,7 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
 # Índice:
 ## Proyectos:
 - [Proyecto 1: AI-Scribe](https://github.com/yodak025/LTAW-Practicas/wiki/AI‐Scribe)
-- [Proyecto 2: Kill Two Birds With One Stone]()
+- [Proyecto 2: Kill Two Birds With One Stone](https://github.com/yodak025/LTAW-Practicas/wiki/Kill-Two-Birds-With-One-Stone)
 ## Prácticas:
 
 - [Práctica 0: About Me!](https://github.com/yodak025/LTAW-Practicas/wiki/P0_About_me)
