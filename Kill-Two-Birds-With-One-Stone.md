@@ -1,9 +1,8 @@
 
 ___
-**Kill Two Birds with One Stone [🐦](https://github.com/yodak025/LTAW-Practicas/wiki/TheRealK2Bw1S)**
+# **Kill Two Birds with One Stone [🐦](https://github.com/yodak025/LTAW-Practicas/wiki/TheRealK2Bw1S)**
 
-___
-*idiom: to succeed in achieving two things in a single action*
+### *idiom: to succeed in achieving two things in a single action*
 ___
 Kill Two Birds with One Stone es un juego multijugador competitivo. Para ganar, el jugador de la piedra debe trazar una recta dentro del *drawing pad*, que definirá la trayectoria de la misma. Mientras tanto, los pájaros deben comerse las frutas...
 
