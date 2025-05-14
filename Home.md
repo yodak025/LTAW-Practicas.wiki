@@ -16,13 +16,12 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
     - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Manual-de-Usuario)
     - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-2:-Documentaci%C3%B3n-T%C3%A9cnica)
 - [Práctica 3: Kill Two Birds with One Stone ‐ The Game](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-3:-Kill-Two-Birds-with-One-Stone-‐-The-Game)
+    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Manual-de-Usuario)
+    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-3:-Documentaci%C3%B3n-T%C3%A9cnica)
 - [Práctica 4: Kill Two Birds with One Stone ‐ Server App]()
-# 
-## Proyectos
-- [Tienda Online](https://github.com/yodak025/LTAW-Practicas/wiki/Tienda-Online)
-    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Manual-de-Usuario)
-    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-1:-Documentaci%C3%B3n-T%C3%A9cnica)
+    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Manual-de-Usuario) 
+    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-4:-Documentaci%C3%B3n-T%C3%A9cnica)
+
 ## Recursos Interesantes: 
 - [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
-    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Manual-de-Usuario) 
-    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-1:-Documentaci%C3%B3n-T%C3%A9cnica)
+    
