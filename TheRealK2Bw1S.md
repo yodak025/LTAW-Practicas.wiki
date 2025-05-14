@@ -13,3 +13,4 @@ Ahora ha pasado un año y, desde entonces, he conseguido resolver la mayoría de
 Ahora bien, para la práctica 3 de LTAW he tenido la oportunidad de darle un final mucho más digno a este proyecto, que no tiene demasiado valor como videojuego pero si como historia de superación y crecimiento personal. Por eso toda la turra previa jajaja. 
 
 Una vez puesto el contexto por delante:
+[Volver al Proyecto](https://github.com/yodak025/LTAW-Practicas/wiki/Kill-Two-Birds-With-One-Stone)
