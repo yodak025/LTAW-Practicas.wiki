@@ -1,5 +1,5 @@
 # ¡Bienvenido!
-Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías Web. Aquí podrás encontrar algunas de mis mejores aplicaciones por el momento. También podrás encontrar algunas de mis historias y en general una wiki excesivamente personal. 
+Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías Web. Aquí podrás encontrar algunas de mis mejores aplicaciones por el momento. También podrás encontrar algunas de mis historias y en general una wiki excesivamente personal. ¡Espero que lo disfrutes!
 
 # Índice:
 ## Proyectos:
