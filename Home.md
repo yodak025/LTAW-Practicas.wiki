@@ -20,7 +20,9 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
 # 
 ## Proyectos
 - [Tienda Online](https://github.com/yodak025/LTAW-Practicas/wiki/Tienda-Online)
-
+    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Manual-de-Usuario)
+    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-1:-Documentaci%C3%B3n-T%C3%A9cnica)
 ## Recursos Interesantes: 
 - [Wiki de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
-  
+    - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Manual-de-Usuario) 
+    - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-1:-Documentaci%C3%B3n-T%C3%A9cnica)
