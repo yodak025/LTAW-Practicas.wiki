@@ -31,6 +31,8 @@ Se ha implementado un sistema de interfaces dinámico. Se busca crear una SPA co
 - **AudioSettingContent**: Controles específicos para ajustar volumen y silenciar/activar el audio del juego.
 - **ToggleFullScreen**: Botón que permite alternar entre modo pantalla completa y normal.
 
+Estos componentes son manejados mediante una clase cuyos métodos modifican el contenido dentro del bloque menu en el html. Estos métodos son a la vez usados dentro de los callbacks de los otros métodos, de forma que se consigue el efecto de navegación dentro de la SPA.
+
 
 ## Información Relevante
 ### ¿Que es una SPA?
