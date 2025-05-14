@@ -15,8 +15,8 @@ Esta es la wiki de las prácticas para la asignatura Laboratorio de Tecnologías
 - [Práctica 2: Funcionalidad de AI-Scribe](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-2:-Funcionalidad-de-AI‐Scribe)
     - [Manual de Usuario](https://github.com/yodak025/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Manual-de-Usuario)
     - [Documentación Técnica](https://github.com/yodak025/LTAW-Practicas/wiki/Practica-2:-Documentaci%C3%B3n-T%C3%A9cnica)
-- [Práctica 3: Coming soon!]()
-- [Práctica 4: Coming soon!]()
+- [Práctica 3: Kill Two Birds with One Stone ‐ The Game](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-3:-Kill-Two-Birds-with-One-Stone-‐-The-Game)
+- [Práctica 4: Kill Two Birds with One Stone ‐ Server App]()
 # 
 ## Proyectos
 - [Tienda Online](https://github.com/yodak025/LTAW-Practicas/wiki/Tienda-Online)
