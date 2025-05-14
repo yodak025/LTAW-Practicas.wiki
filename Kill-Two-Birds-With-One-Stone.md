@@ -9,7 +9,7 @@ Kill Two Birds with One Stone es un juego multijugador competitivo. Para ganar, 
 
 ## Prácticas Involucradas 
 - [Práctica 3: Kill Two Birds with One Stone - The Game](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-3:-Kill-Two-Birds-with-One-Stone-‐-The-Game)
-- [Práctica 4: Kill Two Birds with One Stone - Server App](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-3:-Kill-Two-Birds-with-One-Stone-‐-Server-App)
+- [Práctica 4: Kill Two Birds with One Stone - Server App](https://github.com/yodak025/LTAW-Practicas/wiki/Práctica-4:-Kill-Two-Birds-with-One-Stone-‐-Server-App)
 
 ## Comentario Sobre *Github Copilot*
 Soy usuario de *Github Copilot* desde el verano pasado, gracias al programa *Github Students*. A día de hoy, la inteligencia artificial está llegando a puntos realmente absurdos. Por tanto y ante la preocupación de no llegar a cumplir mi objetivo de darle un final digno a este proyecto, he utilizado este asistente de programación de forma reiterada, abusiva, deliberadamente me he propuesto escribir la menor cantidad de código posible. Pido comprensión con respecto a esto, es algo que hay que aprender a utilizar en los tiempos que corren.
